@@ -2,7 +2,7 @@
     "device_id": "MOTOR_001",
     "device_name": "工业电机",
     "status": "running",
-    "temperature": 44.7,
-    "speed": 1479,
-    "vibration": 0.76
+    "temperature": 51.37,
+    "speed": 1448,
+    "vibration": 0.19
 }
